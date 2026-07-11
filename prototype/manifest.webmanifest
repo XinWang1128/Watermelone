@@ -1,0 +1,24 @@
+{
+  "name": "保熟吗",
+  "short_name": "保熟吗",
+  "description": "通过手机录音分析西瓜敲击声，辅助判断成熟度和内部状态。",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#fffdf8",
+  "theme_color": "#f9fff7",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "./assets/watermelon-slice.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./assets/watermelon-slice.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
